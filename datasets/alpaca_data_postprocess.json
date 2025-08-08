@@ -1,0 +1,502 @@
+[
+    {
+        "prompt": "Give three tips for staying healthy. ",
+        "output_length_bucket": 0,
+        "output_token_length": 43
+    },
+    {
+        "prompt": "What are the three primary colors? ",
+        "output_length_bucket": 0,
+        "output_token_length": 14
+    },
+    {
+        "prompt": "Describe the structure of an atom. ",
+        "output_length_bucket": 0,
+        "output_token_length": 71
+    },
+    {
+        "prompt": "How can we reduce air pollution? ",
+        "output_length_bucket": 0,
+        "output_token_length": 80
+    },
+    {
+        "prompt": "Describe a time when you had to make a difficult decision. ",
+        "output_length_bucket": 1,
+        "output_token_length": 153
+    },
+    {
+        "prompt": "Identify the odd one out. Twitter, Instagram, Telegram",
+        "output_length_bucket": 0,
+        "output_token_length": 3
+    },
+    {
+        "prompt": "Explain why the following fraction is equivalent to 1/4 4/16",
+        "output_length_bucket": 0,
+        "output_token_length": 46
+    },
+    {
+        "prompt": "Write a short story in third person narration about a protagonist who has to make an important career decision. ",
+        "output_length_bucket": 1,
+        "output_token_length": 217
+    },
+    {
+        "prompt": "Render a 3D model of a house ",
+        "output_length_bucket": 0,
+        "output_token_length": 20
+    },
+    {
+        "prompt": "Evaluate this sentence for spelling and grammar mistakes He finnished his meal and left the resturant",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "How did Julius Caesar die? ",
+        "output_length_bucket": 0,
+        "output_token_length": 50
+    },
+    {
+        "prompt": "What is the capital of France? ",
+        "output_length_bucket": 0,
+        "output_token_length": 9
+    },
+    {
+        "prompt": "Generate a list of ten items a person might need for a camping trip ",
+        "output_length_bucket": 0,
+        "output_token_length": 54
+    },
+    {
+        "prompt": "Discuss the causes of the Great Depression ",
+        "output_length_bucket": 0,
+        "output_token_length": 86
+    },
+    {
+        "prompt": "Classify the following into animals, plants, and minerals Oak tree, copper ore, elephant",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "Explain the use of word embeddings in Natural Language Processing ",
+        "output_length_bucket": 0,
+        "output_token_length": 108
+    },
+    {
+        "prompt": "Describe the function of a computer motherboard ",
+        "output_length_bucket": 0,
+        "output_token_length": 93
+    },
+    {
+        "prompt": "Reverse engineer this code to create a new version def factorialize(num):\n  factorial = 1\n  for i in range(1, num):\n    factorial *= i\n  \n  return factorial",
+        "output_length_bucket": 0,
+        "output_token_length": 37
+    },
+    {
+        "prompt": "Propose an ethical solution to the problem of data privacy ",
+        "output_length_bucket": 0,
+        "output_token_length": 87
+    },
+    {
+        "prompt": "Generate three verbs that mean the same as \"to apologize\" ",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "What does DNA stand for? ",
+        "output_length_bucket": 0,
+        "output_token_length": 15
+    },
+    {
+        "prompt": "Compare and contrast the Cuban Missile Crisis and the Vietnam War. ",
+        "output_length_bucket": 2,
+        "output_token_length": 266
+    },
+    {
+        "prompt": "Generate a list of random words. ",
+        "output_length_bucket": 0,
+        "output_token_length": 48
+    },
+    {
+        "prompt": "Transcribe the recording into text. Recording about the history of Waterloo",
+        "output_length_bucket": 2,
+        "output_token_length": 289
+    },
+    {
+        "prompt": "Who is the world's most famous painter? ",
+        "output_length_bucket": 0,
+        "output_token_length": 88
+    },
+    {
+        "prompt": "Explain the concept of cogging torque. ",
+        "output_length_bucket": 1,
+        "output_token_length": 159
+    },
+    {
+        "prompt": "Look up the boiling point of water. ",
+        "output_length_bucket": 0,
+        "output_token_length": 97
+    },
+    {
+        "prompt": "Describe the life and reign of King Charles II. ",
+        "output_length_bucket": 1,
+        "output_token_length": 181
+    },
+    {
+        "prompt": "Find the area of a circle given its radius. Radius = 4",
+        "output_length_bucket": 0,
+        "output_token_length": 59
+    },
+    {
+        "prompt": "Identify the lines of longitude that divides North and South America. ",
+        "output_length_bucket": 0,
+        "output_token_length": 81
+    },
+    {
+        "prompt": "Explain the process of cellular respiration in plants. ",
+        "output_length_bucket": 1,
+        "output_token_length": 150
+    },
+    {
+        "prompt": "Rewrite the following sentence using active voice. The news report was read by the captain.",
+        "output_length_bucket": 0,
+        "output_token_length": 9
+    },
+    {
+        "prompt": "Generate a list of adjectives that describe a person as brave. ",
+        "output_length_bucket": 0,
+        "output_token_length": 57
+    },
+    {
+        "prompt": "Outline the consequences of deforestation. ",
+        "output_length_bucket": 1,
+        "output_token_length": 146
+    },
+    {
+        "prompt": "Develop a plan to reduce electricity usage in a home. ",
+        "output_length_bucket": 1,
+        "output_token_length": 130
+    },
+    {
+        "prompt": "Arrange the words in the given sentence to form a grammatically correct sentence. quickly the brown fox jumped",
+        "output_length_bucket": 0,
+        "output_token_length": 9
+    },
+    {
+        "prompt": "Analyze the given text for its tone. The world has been greatly impacted by the COVID-19 pandemic and it has drastically changed our lives.",
+        "output_length_bucket": 0,
+        "output_token_length": 54
+    },
+    {
+        "prompt": "Use the given data to calculate the median. [2, 3, 7, 8, 10]",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "Rewrite the given paragraph in a shorter, easier to understand form. Although it is generally accepted that the internet has allowed us to connect with people all over the world, there are still those people who are not familiar with its basic functions, who don\u2019t understand why it has become so commonplace, or what its true capabilities are.",
+        "output_length_bucket": 0,
+        "output_token_length": 38
+    },
+    {
+        "prompt": "Design a logo for a website about recycling. ",
+        "output_length_bucket": 0,
+        "output_token_length": 57
+    },
+    {
+        "prompt": "Generate a poem that expresses joy. ",
+        "output_length_bucket": 0,
+        "output_token_length": 96
+    },
+    {
+        "prompt": "Convert the given equation into an algebraic expression. 3x+5y=9",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "Brainstorm possible solutions to reduce water pollution. ",
+        "output_length_bucket": 0,
+        "output_token_length": 120
+    },
+    {
+        "prompt": "Explain why the given definition is wrong. A mole is an animal that lives underground.",
+        "output_length_bucket": 0,
+        "output_token_length": 55
+    },
+    {
+        "prompt": "Variable x is defined as \u201c4x + 2y = 10\u201d. Find the value of x. ",
+        "output_length_bucket": 0,
+        "output_token_length": 53
+    },
+    {
+        "prompt": "Write a short paragraph about the given topic. The importance of using renewable energy",
+        "output_length_bucket": 0,
+        "output_token_length": 112
+    },
+    {
+        "prompt": "Explain the concept of artificial intelligence in simple terms. ",
+        "output_length_bucket": 0,
+        "output_token_length": 99
+    },
+    {
+        "prompt": "Design an app for a delivery company. ",
+        "output_length_bucket": 0,
+        "output_token_length": 90
+    },
+    {
+        "prompt": "Summarize the given passage. A recent study showed that global climate change is one of the most important challenges facing the world today. The consequences of global warming include rising sea levels, extreme weather events and biodiversity loss. Climate change is caused by human activities such as burning fossil fuels, and if unchecked will have long-term and devastating impacts on the planet.",
+        "output_length_bucket": 0,
+        "output_token_length": 64
+    },
+    {
+        "prompt": "Extract the facts from the paragraph. Online education continues to become more popular for schools and students alike. Its advantages are generally lower costs, less commitment and the ability to study at a time, place and pace that suits the student.",
+        "output_length_bucket": 0,
+        "output_token_length": 36
+    },
+    {
+        "prompt": "Edit the following sentence to make it more concise. He ran to the bus stop in order to catch the bus that was due to arrive in five minutes.",
+        "output_length_bucket": 0,
+        "output_token_length": 16
+    },
+    {
+        "prompt": "Generate a poem with 10 lines. ",
+        "output_length_bucket": 1,
+        "output_token_length": 136
+    },
+    {
+        "prompt": "Convert from celsius to fahrenheit. Temperature in Celsius: 15",
+        "output_length_bucket": 0,
+        "output_token_length": 10
+    },
+    {
+        "prompt": "Arrange the given numbers in ascending order. 2, 4, 0, 8, 3",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "Calculate the total surface area of a cube with a side length of 5 cm. ",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "What is the force on a 1 kg mass due to the gravitational force? ",
+        "output_length_bucket": 0,
+        "output_token_length": 20
+    },
+    {
+        "prompt": "Provide one example for a cultural practice. ",
+        "output_length_bucket": 0,
+        "output_token_length": 14
+    },
+    {
+        "prompt": "Given a set of numbers, find the maximum value. Set: {10, 3, 25, 6, 16}",
+        "output_length_bucket": 0,
+        "output_token_length": 8
+    },
+    {
+        "prompt": "Give two examples of a liquid. ",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "What is the product of 6 and 2? ",
+        "output_length_bucket": 0,
+        "output_token_length": 11
+    },
+    {
+        "prompt": "What type of plant is a skunk cabbage? ",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "Convert the given binary number to its decimal equivalent. 101101",
+        "output_length_bucket": 0,
+        "output_token_length": 12
+    },
+    {
+        "prompt": "Name two types of desert biomes. ",
+        "output_length_bucket": 0,
+        "output_token_length": 17
+    },
+    {
+        "prompt": "Given a sentence, convert it into passive voice. The dog barked at the alley cat.",
+        "output_length_bucket": 0,
+        "output_token_length": 12
+    },
+    {
+        "prompt": "Transform the following sentence into the passive voice I bought a book",
+        "output_length_bucket": 0,
+        "output_token_length": 9
+    },
+    {
+        "prompt": "Create a dialog between two people who are discussing a scientific phenomenon Hydropower",
+        "output_length_bucket": 0,
+        "output_token_length": 75
+    },
+    {
+        "prompt": "Identify the most suitable adverb for the following sentence She works",
+        "output_length_bucket": 0,
+        "output_token_length": 8
+    },
+    {
+        "prompt": "Find the main idea of the following passage Climate change is an increasingly contentious global issue. It is already having a drastic effect on the environment and human lives. We are already seeing an increase in extreme weather events and rising sea levels, both of which have a major impact on the planet.",
+        "output_length_bucket": 0,
+        "output_token_length": 39
+    },
+    {
+        "prompt": "Analyze the tone of the following sentences I am so upset with you right now",
+        "output_length_bucket": 0,
+        "output_token_length": 14
+    },
+    {
+        "prompt": "Construct an argument to defend the following statement Alternative energy sources are critical to solving the climate crisis",
+        "output_length_bucket": 0,
+        "output_token_length": 113
+    },
+    {
+        "prompt": "Convert the following sentence into the present continuous tense He reads books",
+        "output_length_bucket": 0,
+        "output_token_length": 7
+    },
+    {
+        "prompt": "Give an example of a metaphor that uses the following object Stars",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "Describe the following person John",
+        "output_length_bucket": 0,
+        "output_token_length": 54
+    },
+    {
+        "prompt": "Construct a mathematical problem with the following numbers 21, 4",
+        "output_length_bucket": 0,
+        "output_token_length": 23
+    },
+    {
+        "prompt": "Aim to reduce the following sentence without changing its meaning When he came in, he woke everyone up",
+        "output_length_bucket": 0,
+        "output_token_length": 8
+    },
+    {
+        "prompt": "Identify the conjunctions in the following sentence She wrote a letter and sealed it",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "Rewrite the following sentence in the third person I am anxious",
+        "output_length_bucket": 0,
+        "output_token_length": 6
+    },
+    {
+        "prompt": "Generate a list of business ideas for a food delivery service. ",
+        "output_length_bucket": 1,
+        "output_token_length": 219
+    },
+    {
+        "prompt": "Edit the following sentence to improve clarity and flow. The restaurant has great food though the prices are a bit hefty",
+        "output_length_bucket": 0,
+        "output_token_length": 14
+    },
+    {
+        "prompt": "Imagine you are speaking with a customer who is unsatisfied with the product they bought from you. Construct a response that diffuses the situation. ",
+        "output_length_bucket": 0,
+        "output_token_length": 65
+    },
+    {
+        "prompt": "Explain the concept of a bubble sort algorithm to a non-technical audience. ",
+        "output_length_bucket": 0,
+        "output_token_length": 90
+    },
+    {
+        "prompt": "Classify the following incident as a breach of protocol. Output 1 for breach, and 0 for no breach. Using a school laptop for personal use",
+        "output_length_bucket": 0,
+        "output_token_length": 3
+    },
+    {
+        "prompt": "Given the following input, construct a creative story. A magic bow and arrow",
+        "output_length_bucket": 0,
+        "output_token_length": 124
+    },
+    {
+        "prompt": "Generate a list of methods to reduce food waste. ",
+        "output_length_bucket": 1,
+        "output_token_length": 222
+    },
+    {
+        "prompt": "Propose an idea for a self-driving car. ",
+        "output_length_bucket": 1,
+        "output_token_length": 154
+    },
+    {
+        "prompt": "Explain the concept of a linear regression model using simple language. ",
+        "output_length_bucket": 0,
+        "output_token_length": 94
+    },
+    {
+        "prompt": "Construct a list of tips to help reduce stress. ",
+        "output_length_bucket": 1,
+        "output_token_length": 208
+    },
+    {
+        "prompt": "Write a review of a recent movie you watched. Parasite (2019)",
+        "output_length_bucket": 1,
+        "output_token_length": 134
+    },
+    {
+        "prompt": "Create a Twitter post to promote your new product. Alisha's All Natural Jam",
+        "output_length_bucket": 0,
+        "output_token_length": 91
+    },
+    {
+        "prompt": "Given the following input, classify the verb as transitive or intransitive. improve",
+        "output_length_bucket": 0,
+        "output_token_length": 5
+    },
+    {
+        "prompt": "Generate a list of marketing strategies to promote a new mobile app. ",
+        "output_length_bucket": 1,
+        "output_token_length": 220
+    },
+    {
+        "prompt": "Rewrite the sentence to provide more clarity and flow. Making the decision to rent a house was a wise choice",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "Give a description of the following customer segment. Online shoppers in the US aged between 18-25",
+        "output_length_bucket": 0,
+        "output_token_length": 74
+    },
+    {
+        "prompt": "Design a logo for a mobile application. ",
+        "output_length_bucket": 0,
+        "output_token_length": 59
+    },
+    {
+        "prompt": "Generate a list of country names in the western hemisphere. ",
+        "output_length_bucket": 0,
+        "output_token_length": 42
+    },
+    {
+        "prompt": "Translate the following phrase into French. I miss you",
+        "output_length_bucket": 0,
+        "output_token_length": 7
+    },
+    {
+        "prompt": "Explain what an API is. ",
+        "output_length_bucket": 0,
+        "output_token_length": 74
+    },
+    {
+        "prompt": "Compute the area of a rectangle with length 10cm and width 5cm. ",
+        "output_length_bucket": 0,
+        "output_token_length": 13
+    },
+    {
+        "prompt": "Find the capital of Spain. ",
+        "output_length_bucket": 0,
+        "output_token_length": 9
+    },
+    {
+        "prompt": "Classify the following statement as true or false. The Supreme Court is the highest court in the US.",
+        "output_length_bucket": 0,
+        "output_token_length": 4
+    }
+]
